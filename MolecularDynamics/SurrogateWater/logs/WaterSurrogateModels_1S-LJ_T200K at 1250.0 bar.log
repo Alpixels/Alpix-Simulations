@@ -1,0 +1,6 @@
+Technique     : MolecularDynamics
+Project       : SurrogateWater
+Simulation    : WaterSurrogateModels_1S-LJ_T200K at 1250.0 bar
+Status        : OK
+Runtime (s)   : 349
+Timestamp     : 2026-12-04 01:10:38
