@@ -1,6 +1,6 @@
 Technique     : MolecularDynamics
 Project       : SurrogateWater
 Simulation    : WaterSurrogateModels_SPC_T330K at 1350.0 bar
-Status        : FAIL
-Runtime (s)   : 0
-Timestamp     : 2026-12-02 02:08:19
+Status        : OK
+Runtime (s)   : 1229
+Timestamp     : 2026-12-06 22:48:54
