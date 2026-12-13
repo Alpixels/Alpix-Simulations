@@ -2,5 +2,5 @@ Technique     : MolecularDynamics
 Project       : VirialEquivalence
 Simulation    : Virial equivalence - LJCS - Transport coefficients - for Fluid01 at Rho020
 Status        : FAIL
-Runtime (s)   : 1580
-Timestamp     : 2026-12-13 16:14:47
+Runtime (s)   : 0
+Timestamp     : 2026-12-13 16:38:34
